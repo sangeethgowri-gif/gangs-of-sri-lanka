@@ -156,7 +156,6 @@ Six short tunes were composed for this game.
 ## Voices
 - Sinhala: SinhalaVITS-TTS-M2 and F2, Dialog Axiata PLC and the Dialog - University of Moratuwa Research Lab, MPL-2.0
 - English: Kokoro 82M by hexgrad, Apache-2.0
-- 40 lines were recorded for this game; some were changed into made-up voices with OpenVoice V2 (MIT)
 
 ## Map
 Map data (c) OpenStreetMap contributors, Open Database License (ODbL), https://www.openstreetmap.org/copyright
